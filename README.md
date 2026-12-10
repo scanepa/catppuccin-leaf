@@ -25,19 +25,19 @@ This port of <a href="https://github.com/catppuccin/">Catppuccin</a> is special 
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://user-images.githubusercontent.com/56817415/213473391-603bdc68-68f4-4877-a15a-b469040928b5.png"/>
+<img src="images/leaf-catppuccin-latte.png"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://user-images.githubusercontent.com/56817415/213473368-16931b70-fd84-4a89-a698-1b1bca1f82de.png"/>
+<img src="images/leaf-catppuccin-frappe.png"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://user-images.githubusercontent.com/56817415/213473285-7bd858be-6947-4d9e-8c01-2573cbc7e76c.png"/>
+<img src="images/leaf-catppuccin-macchiato.png"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://user-images.githubusercontent.com/56817415/213471997-34837219-88cc-4db2-baca-e25813a89789.png"/>
+<img src="images/leaf-catppuccin-mocha.png"/>>
 </details>
 
 <!-- panvimdoc-ignore-end -->
