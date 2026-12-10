@@ -1,0 +1,111 @@
+# Catppuccin Frappé theme for leaf.
+# Palette: https://github.com/catppuccin/catppuccin
+#
+# leaf can't load .tmTheme files, so code blocks use a bundled syntect theme.
+base = "ocean"
+syntax = "base16-ocean.dark"
+
+[ui]
+toc_bg = "#292c3c"                      # mantle
+toc_border = "#51576d"                  # surface1
+content_bg = "#303446"                  # base
+scrollbar_hover = "#ca9ee6"             # mauve
+status_bg = "#292c3c"                   # mantle
+status_separator = "#737994"            # overlay0
+status_brand_fg = "#303446"             # base
+status_brand_bg = "#ca9ee6"             # mauve
+status_filename_fg = "#c6d0f5"          # text
+status_filename_bg = "#414559"          # surface0
+status_watch_fg = "#a6d189"             # green
+status_watch_bg = "#424c50"             # green @ 15%
+status_reloaded_fg = "#303446"          # base
+status_reloaded_bg = "#a6d189"          # green
+status_search_fg = "#e5c890"            # yellow
+status_search_bg = "#414559"            # surface0
+status_success_fg = "#a6d189"           # green
+status_success_bg = "#424c50"           # green @ 15%
+status_warning_fg = "#e5c890"           # yellow
+status_error_fg = "#e78284"             # red
+status_error_bg = "#4b404f"             # red @ 15%
+status_shortcut_fg = "#838ba7"          # overlay1
+status_percent_fg = "#ca9ee6"           # mauve
+status_dot_fg = "#737994"               # overlay0
+toc_hover_fg = "#c6d0f5"                # text
+toc_header_fg = "#838ba7"               # overlay1
+toc_active_bg = "#414559"               # surface0
+toc_inactive_bg = "#292c3c"             # mantle
+toc_accent = "#ca9ee6"                  # mauve
+toc_index_inactive = "#626880"          # surface2
+toc_primary_active = "#c6d0f5"          # text
+toc_primary_inactive = "#b5bfe2"        # subtext1
+toc_secondary_inactive = "#626880"      # surface2
+toc_secondary_text_active = "#c6d0f5"   # text
+toc_secondary_text_inactive = "#838ba7" # overlay1
+
+[markdown]
+search_highlight_bg = "#51576d"         # surface1
+search_match_bg = "#e5c890"             # yellow
+code_gutter = "#626880"                 # surface2
+blockquote_marker = "#737994"           # overlay0
+list_level_1 = "#ca9ee6"                # mauve
+list_level_2 = "#8caaee"                # blue
+list_level_3 = "#81c8be"                # teal
+ordered_list = "#ef9f76"                # peach
+table_border = "#51576d"                # surface1
+table_separator = "#414559"             # surface0
+table_header = "#babbf1"                # lavender
+table_cell = "#c6d0f5"                  # text
+heading_1 = "#e78284"                   # red
+heading_2 = "#ef9f76"                   # peach
+heading_3 = "#e5c890"                   # yellow
+heading_4 = "#a6d189"                   # green
+heading_other = "#85c1dc"               # sapphire
+heading_underline = "#51576d"           # surface1
+code_frame = "#51576d"                  # surface1
+code_label = "#a5adce"                  # subtext0
+inline_code_fg = "#a6d189"              # green
+inline_code_bg = "#414559"              # surface0
+rule = "#51576d"                        # surface1
+link_icon = "#8caaee"                   # blue
+link_text = "#8caaee"                   # blue
+link_hover = "#f2d5cf"                  # rosewater
+blockquote_text = "#a5adce"             # subtext0
+text = "#c6d0f5"                        # text
+strong_text = "#f2d5cf"                 # rosewater
+latex_inline_fg = "#f4b8e4"             # pink
+latex_inline_bg = "#414559"             # surface0
+latex_block_fg = "#f4b8e4"              # pink
+mermaid_keyword = "#ca9ee6"             # mauve
+mermaid_arrow = "#99d1db"               # sky
+mermaid_label = "#a6d189"               # green
+mermaid_block_fg = "#c6d0f5"            # text
+mark_fg = "#303446"                     # base
+mark_bg = "#e5c890"                     # yellow
+task_checked = "#a6d189"                # green
+task_unchecked = "#838ba7"              # overlay1
+alert_note = "#8caaee"                  # blue
+alert_tip = "#a6d189"                   # green
+alert_important = "#ca9ee6"             # mauve
+alert_warning = "#e5c890"               # yellow
+alert_caution = "#e78284"               # red
+footnote_ref = "#8caaee"                # blue
+footnote_text = "#a5adce"               # subtext0
+
+[diff]
+add_fg = "#a6d189"                      # green
+add_bg = "#424c50"                      # green @ 15%
+del_fg = "#e78284"                      # red
+del_bg = "#4b404f"                      # red @ 15%
+context_fg = "#a5adce"                  # subtext0
+hunk_header_fg = "#ef9f76"              # peach
+filename_fg = "#8caaee"                 # blue
+frame_fg = "#626880"                    # surface2
+tree_active = "#85c1dc"                 # sapphire
+intra_add = "#53635a"                   # green @ 30%
+intra_del = "#674b59"                   # red @ 30%
+meta_note_fg = "#babbf1"                # lavender
+meta_note_bg = "#3e465f"                # blue @ 15%
+meta_note_sigil_fg = "#8caaee"          # blue
+file_separator_fg = "#b5bfe2"           # subtext1
+tree_tag_change = "#ef9f76"             # peach
+tree_tag_renamed = "#8caaee"            # blue
